@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV de Pablo Acebrón</title>
+<meta name="claude:search" content="Currículum de Pablo Acebrón para un puesto de software developer en RETO Health. Página de una sola columna, sobria, con cifras del periodo de prueba, proyectos propios, formación y trayectoria en salud y deporte. Se lee de arriba abajo y se puede imprimir en una hoja.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: una columna estrecha de lectura; cabecera con nombre y propuesta, franja de cuatro cifras, y secciones con etiqueta a la izquierda en pantallas anchas. */
+:root{
+  --bg:#f5f7f5; --surface:#ffffff; --ink:#13201c; --muted:#5a6964; --line:#dbe2de; --accent:#1d5b49; --rest:#c3cec9;--flag:#8a5a00; --flag-bg:#fbf1d9;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1614;--surface:#161f1c;--ink:#e8eeeb;--muted:#9aa9a3;--line:#27332f;--accent:#7fc9b0;--rest:#3a4843;--flag:#f0c869;--flag-bg:#3a2e10;color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#0f1614;--surface:#161f1c;--ink:#e8eeeb;--muted:#9aa9a3;--line:#27332f;--accent:#7fc9b0;--rest:#3a4843;--flag:#f0c869;--flag-bg:#3a2e10;color-scheme:dark;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.page{max-width:860px;margin:0 auto;padding:48px 24px 64px;display:flex;flex-direction:column;gap:36px}
+header{display:flex;flex-direction:column;gap:14px;border-bottom:1px solid var(--line);padding-bottom:28px}
+h1{font-family:var(--display);font-weight:500;font-size:clamp(2.2rem,6vw,3.2rem);line-height:1.05;margin:0;letter-spacing:-0.01em;text-wrap:balance}
+.role{font-size:1.05rem;font-weight:600;color:var(--accent);margin:0}
+.lead{font-family:var(--display);font-size:1.3rem;line-height:1.4;margin:0;max-width:62ch;text-wrap:pretty}
+.contact{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:.92rem;color:var(--muted);margin:0;padding:0;list-style:none}
+.contact a{color:inherit}
+.figures{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.figures div{background:var(--surface);padding:16px 16px 14px;display:flex;flex-direction:column;gap:4px}
+.figures b{font-family:var(--display);font-weight:500;font-size:2rem;line-height:1;font-variant-numeric:tabular-nums}
+.figures span{font-size:.84rem;color:var(--muted);line-height:1.35}
+section{display:grid;grid-template-columns:150px 1fr;gap:8px 28px}
+h2{font-size:.78rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:4px 0 0}
+.body{display:flex;flex-direction:column;gap:18px;min-width:0}
+.item{display:flex;flex-direction:column;gap:6px}
+.item h3{font-size:1.02rem;font-weight:600;margin:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}
+.item h3 a{color:inherit}
+.item h3 small{font-weight:400;font-size:.88rem;color:var(--muted)}
+.item p{margin:0;max-width:66ch}
+ul.pts{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:7px;max-width:66ch}
+ul.pts li::marker{color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font-size:.84rem;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 11px}
+.tbc{background:var(--flag-bg);color:var(--flag);font-size:.8rem;font-weight:500;border-radius:4px;padding:1px 6px;white-space:nowrap}
+.note{font-size:.84rem;color:var(--muted);margin:0}
+.visuals{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.card.wide{grid-column:1/-1}
+figcaption{display:flex;flex-direction:column;gap:2px}
+figcaption b{font-weight:600}
+figcaption span{font-size:.86rem;color:var(--muted)}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;height:190px;align-items:end}
+.col{display:grid;grid-template-rows:1fr auto auto;height:100%;justify-items:center;gap:4px;position:relative}
+.col i{align-self:end;width:100%;max-width:64px;background:var(--accent);border-radius:4px 4px 0 0;display:block}
+.col.part i{background:repeating-linear-gradient(135deg,var(--accent) 0 5px,transparent 5px 9px);border:1px solid var(--accent)}
+.col b{font-variant-numeric:tabular-nums;font-weight:600}
+.col span{font-size:.78rem;color:var(--muted);text-align:center}
+.col{grid-template-rows:1fr auto auto}
+.rows{display:flex;flex-direction:column;gap:12px}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center}
+.row span{grid-column:1/-1;font-size:.88rem}
+.row i{display:block;height:12px;background:var(--accent);border-radius:3px}
+.row b{font-variant-numeric:tabular-nums;font-weight:600;font-size:.9rem;min-width:3ch;text-align:right}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;counter-reset:s}
+.flow li{counter-increment:s;border-top:3px solid var(--accent);padding-top:10px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.flow li::before{content:counter(s);font-family:var(--display);font-size:1.3rem;line-height:1;color:var(--accent)}
+.flow b{font-weight:600;font-size:.95rem}
+.flow span{font-size:.8rem;color:var(--muted);line-height:1.35}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.who h4{margin:0 0 8px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.who ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:.92rem}
+.who li{padding-left:16px;position:relative}
+.who li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.84rem;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:11px;height:11px;border-radius:2px;display:block}
+i.mine{background:var(--accent)}i.rest{background:var(--rest)}
+.scols{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;height:230px}
+.scol{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;min-width:0;height:100%}
+.scol>b{font-variant-numeric:tabular-nums;font-weight:600;font-size:.9rem}
+.scol .stack{width:100%;max-width:70px;display:flex;flex-direction:column;gap:2px;height:calc((100% - 50px)*var(--h));min-height:4px;flex:none}
+.scol .stack i{display:flex;align-items:center;justify-content:center;border-radius:3px;min-height:2px}
+.scol .stack em{font-style:normal;font-size:.8rem;font-weight:600;color:var(--surface);font-variant-numeric:tabular-nums}
+.scol span{font-size:.76rem;color:var(--muted);text-align:center}
+.scol.part .stack{opacity:.6}
+.print-only{display:none}
+.shots{display:grid;grid-template-columns:2fr 3fr;gap:12px;align-items:start;margin-top:6px}
+.shots figure{margin:0;display:flex;flex-direction:column;gap:6px}
+.shots img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
+.shots figcaption{font-size:.8rem;color:var(--muted)}
+@media (max-width:640px){.shots{grid-template-columns:1fr}}
+@media print{.web{display:none!important}.print-only{display:list-item;list-style:none;font-weight:600;color:var(--accent)}.print-only.tel{font-weight:400;color:inherit}}
+@media (max-width:640px){
+  .visuals{grid-template-columns:1fr}
+  .flow{grid-template-columns:repeat(2,1fr);gap:16px 10px}
+  .who{grid-template-columns:1fr}
+  .page{padding:32px 18px 48px;gap:28px}
+  .figures{grid-template-columns:repeat(2,1fr)}
+  section{grid-template-columns:1fr}
+}
+@page{size:A4;margin:12mm 14mm}
+@media print{
+  :root{--bg:#fff;--surface:#fff;--ink:#13201c;--muted:#4f5d58;--line:#d5dcd8;--accent:#1d5b49}
+  body{font-size:9.2pt;line-height:1.34}
+  .page{padding:0;gap:10pt;max-width:none}
+  header{gap:4pt;padding-bottom:6pt}
+  h1{font-size:21pt}.lead{font-size:10.8pt}.role{font-size:10.5pt}
+  .figures div{padding:4pt 8pt;flex-direction:row;align-items:center;gap:6pt}.figures b{font-size:14pt}.figures span{font-size:7.6pt}
+  section{grid-template-columns:92pt 1fr;gap:4pt 14pt;break-inside:avoid}
+  .body{gap:6pt}.item{gap:3pt}ul.pts{gap:2.5pt}
+  .tags li{padding:1pt 7pt;font-size:8.3pt}
+  .item h3{font-size:10pt}.item h3 small{font-size:8.6pt}.note{font-size:8pt}.contact{font-size:8.8pt;gap:2pt 14pt}h2{font-size:7.4pt;margin-top:2pt}a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+<header>
+  <h1>Pablo Acebrón</h1>
+  <p class="role">Software developer · desarrollo con agentes de IA</p>
+  <p class="lead">Construyo software coordinando agentes de IA. Yo decido qué se hace, reviso el resultado y respondo de lo que llega a producción. Antes de programar me gradué en Exercise Science y jugué al fútbol universitario en Estados Unidos.</p>
+  <ul class="contact">
+    <li>Cabanillas del Campo, Guadalajara</li>
+    <li class="print-only tel">+34 662 534 107</li>
+    <li><a href="mailto:pabloacebron10@gmail.com">pabloacebron10@gmail.com</a></li>
+    <li><a href="https://github.com/itthree-coder">github.com/itthree-coder</a></li>
+    <li><a href="https://github.com/pabloacebron10-droid">github.com/pabloacebron10-droid</a></li>
+    <li class="print-only">Versión web con gráficos: <a href="https://pabloacebron10-droid.github.io/cv/">pabloacebron10-droid.github.io/cv</a></li>
+  </ul>
+</header>
+
+<div class="figures" aria-label="Cifras del periodo de prueba en RETO Health">
+  <div><b>333</b><span>cambios integrados de los 420 de IT desde que entré</span></div>
+  <div><b>16</b><span>funciones de Residences activas en el portal</span></div>
+  <div><b>5</b><span>agentes de IA que coordino a diario</span></div>
+  <div><b>34</b><span>migraciones de base de datos llevadas a producción</span></div>
+</div>
+
+<div class="web visuals">
+  <figure class="card wide">
+    <figcaption><b>Mi parte dentro de IT</b><span>Cambios integrados en la plataforma cada semana, según el tablero de IT. Entré el 16 de noviembre. Desde ese día, 333 de los 420 cambios son de mis cuentas.</span></figcaption>
+    <div class="legend"><span><i class="mine"></i>Mis agentes</span><span><i class="rest"></i>Resto de IT</span></div>
+    <div class="scols" role="img" aria-label="Cambios integrados por semana, total de IT y parte de Pablo Acebrón: 26 oct.: 12 en total, 0 suyos; 2 nov.: 97 en total, 0 suyos; 9 nov.: 77 en total, 0 suyos; 16 nov.: 102 en total, 83 suyos; 23 nov.: 102 en total, 83 suyos; 30 nov.: 141 en total, 105 suyos; 7 dic. (2 días): 75 en total, 62 suyos">
+      <div class="scol"><b>12</b><div class="stack" style="--h:0.085"><i class="rest" style="flex:12"></i></div><span>26 oct.</span></div>
+      <div class="scol"><b>97</b><div class="stack" style="--h:0.688"><i class="rest" style="flex:97"></i></div><span>2 nov.</span></div>
+      <div class="scol"><b>77</b><div class="stack" style="--h:0.546"><i class="rest" style="flex:77"></i></div><span>9 nov.</span></div>
+      <div class="scol"><b>102</b><div class="stack" style="--h:0.723"><i class="rest" style="flex:19"></i><i class="mine" style="flex:83"><em>83</em></i></div><span>16 nov.</span></div>
+      <div class="scol"><b>102</b><div class="stack" style="--h:0.723"><i class="rest" style="flex:19"></i><i class="mine" style="flex:83"><em>83</em></i></div><span>23 nov.</span></div>
+      <div class="scol"><b>141</b><div class="stack" style="--h:1.000"><i class="rest" style="flex:36"></i><i class="mine" style="flex:105"><em>105</em></i></div><span>30 nov.</span></div>
+      <div class="scol part"><b>75</b><div class="stack" style="--h:0.532"><i class="rest" style="flex:13"></i><i class="mine" style="flex:62"><em>62</em></i></div><span>7 dic. (2 días)</span></div>
+    </div>
+  </figure>
+  <figure class="card wide">
+    <figcaption><b>Dónde fue el esfuerzo</b><span>Los 242 cambios que salieron de mi cuenta principal, por área</span></figcaption>
+    <div class="rows" role="img" aria-label="Cambios por área: Residences 119, migraciones de datos 73, integración y despliegue 27, otros 23">
+      <div class="row"><span>Residences</span><i style="width:100%"></i><b>119</b></div>
+      <div class="row"><span>Migraciones de datos seguras</span><i style="width:61.3%"></i><b>73</b></div>
+      <div class="row"><span>Integración y despliegue</span><i style="width:22.7%"></i><b>27</b></div>
+      <div class="row"><span>Núcleo y otros</span><i style="width:19.3%"></i><b>23</b></div>
+    </div>
+  </figure>
+  <figure class="card wide">
+    <figcaption><b>Cómo llega un cambio a producción</b><span>Los pasos por los que pasa cada cambio de mis agentes</span></figcaption>
+    <ol class="flow">
+      <li><b>Prioridad</b><span>La fija el CTO en el tablero</span></li>
+      <li><b>Reparto</b><span>Cada misión, a un agente</span></li>
+      <li><b>Desarrollo</b><span>Con pruebas automáticas</span></li>
+      <li><b>Revisión</b><span>Por un agente que no lo escribió</span></li>
+      <li><b>Jueces</b><span>Comprobación automática</span></li>
+      <li><b>Producción</b><span>Apagado hasta que se activa</span></li>
+    </ol>
+  </figure>
+  <figure class="card wide">
+    <figcaption><b>Qué hay hoy en el portal</b><span>Lo que está activo de Residences, según a quién le sirve</span></figcaption>
+    <div class="who">
+      <div><h4>Equipo comercial</h4><ul><li>Leads en lista, tablero y calendario</li><li>Closer y equipo por cuenta</li><li>Cambio de closer</li><li>Códigos de descuento</li><li>Contrato desde la ficha</li><li>Avisos de contrato sin enviar</li></ul></div>
+      <div><h4>Quien compra</h4><ul><li>Guía del comprador</li><li>Cuestionario de bienvenida</li><li>Ayuda con contacto directo</li><li>Carta de admisión con IA</li><li>Dossier con la carta</li></ul></div>
+      <div><h4>Dirección y operaciones</h4><ul><li>Se cobra lo que se firmó</li><li>Posventa de proyectos</li><li>Tareas de soporte por cuenta</li><li>Documentos en Drive</li><li>Transferencias anotadas</li></ul></div>
+    </div>
+  </figure>
+</div>
+
+<section>
+  <h2>Experiencia</h2>
+  <div class="body">
+    <div class="item">
+      <h3>RETO Health · Desarrollo de la plataforma, periodo de prueba <small>16 nov. – 23 dic. 2026</small></h3>
+      <ul class="pts">
+        <li>Llevo la parte de Residences del portal. Hoy tiene 16 funciones activas: leads en lista, tablero y calendario, closer por cuenta, códigos de descuento, contrato desde la ficha, guía del comprador y carta de admisión con IA.</li>
+        <li>Según el tablero de IT, desde el 16 de noviembre mis cuentas han integrado 333 de los 420 cambios de la plataforma, con 34 migraciones de base de datos.</li>
+        <li>El portal cobra solo lo que dice el contrato firmado y no deja cobrar una cámara sin contrato.</li>
+        <li>Coordino cinco agentes de IA con reglas escritas. Nada delicado entra sin que lo revise un agente distinto del que lo hizo.</li>
+        <li>Conecté Slack con los agentes y dejé preparados en n8n los correos de posventa.</li>
+      </ul>
+      <p class="note">Trabajo dirigiendo agentes de IA; no escribo cada línea a mano. Cifras a 8 de diciembre de 2026, del tablero de IT y de GitHub.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Proyectos propios</h2>
+  <div class="body">
+    <div class="item">
+      <h3>OfiGremio · gestión para autónomos y oficios <small>2026 · en la nube, en Railway</small></h3>
+      <p>Producto propio para fontaneros, electricistas y reformas: presupuestos y partes desde el móvil, firma del cliente en pantalla, PDF y resumen de IVA. Python en el servidor y Docker. Creado en 2026; en beta abierta, pendiente de validar con profesionales.</p>
+      <div class="shots web">
+        <figure><img src="ofigremio-presupuesto.png" alt="Pantalla de OfiGremio para crear un presupuesto, con IVA, retención, garantía, anticipo y total calculado" width="760" height="570"><figcaption>Presupuesto con IVA, garantía y anticipo, listo para generar el PDF</figcaption></figure>
+        <figure><img src="ofigremio-fiscal.png" alt="Cuadro de mando fiscal de OfiGremio con IVA repercutido, IVA soportado y liquidación trimestral" width="1100" height="457"><figcaption>Cuadro fiscal trimestral: IVA repercutido, soportado y resultado</figcaption></figure>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Aplicación para Android y web <small>Flutter y Firebase · en desarrollo</small></h3>
+      <p>Proyecto de 2.º de DAM con acceso con Google, mapas, posición GPS real y fotos, publicado en Firebase Hosting. También en desarrollo: un juego de fútbol callejero 3D para móvil, en C#.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Salud y deporte</h2>
+  <div class="body">
+    <div class="item">
+      <h3><span>Cofundador y divulgador · <a href="https://www.tiktok.com/@vietcapite">@vietcapite</a></span> <small>2022 – 2024</small></h3>
+      <p>Cuenta de divulgación sobre fisiología, biomecánica, hipertrofia, salud y nutrición basada en la literatura científica. Guion y presentación de sus vídeos más técnicos. La cuenta, que hoy lleva mi antiguo socio, suma 97.000 seguidores y 2,2 millones de «me gusta» en TikTok.</p>
+    </div>
+    <div class="item">
+      <h3>Futbolista universitario con beca completa · Point University, Georgia (EE. UU.) <small>2019 – 2022</small></h3>
+      <p>Tres temporadas en la NAIA compaginadas con el grado. Deportista toda la vida.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Formación</h2>
+  <div class="body">
+    <div class="item">
+      <h3>Grado en Exercise Science · Point University, Georgia (EE. UU.) <small>2019 – 2022</small></h3>
+    </div>
+    <div class="item">
+      <h3>CFGS Desarrollo de Aplicaciones Multiplataforma · IES Newton-Salas <small>en curso, último semestre</small></h3>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Herramientas</h2>
+  <div class="body">
+    <div class="item">
+      <h3>Especialidad: flujos de trabajo con agentes de IA</h3>
+      <ul class="tags"><li>Claude Code y equipos de agentes</li><li>Reparto y revisión entre agentes</li><li>n8n</li><li>Slack API</li><li>Pruebas automáticas</li><li>Git y GitHub</li></ul>
+    </div>
+    <div class="item">
+      <h3>Lenguajes y plataformas</h3>
+      <ul class="tags"><li>TypeScript</li><li>React</li><li>MySQL</li><li>Java</li><li>Python</li><li>Dart y Flutter</li><li>Firebase</li></ul>
+    </div>
+    <p class="note">Idiomas: español nativo; inglés C1, con tres años de universidad en Estados Unidos.</p>
+  </div>
+</section>
+
+</main>
+</body>
+</html>
